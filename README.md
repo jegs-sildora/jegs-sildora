@@ -2,7 +2,9 @@
 
 # Hi, I'm Jegrick A. Sildora 👋
 
-**Full Stack Developer · I build practical web, mobile and cloud-ready systems.**
+**Full Stack Engineer · IT Support & Networking**
+
+I build practical web and mobile systems — and keep devices, systems and networks running.
 
 Bacolod City, Philippines
 
@@ -16,14 +18,20 @@ Bacolod City, Philippines
 
 ## About me
 
-I'm a **Full Stack Developer** who enjoys turning real operational workflows into reliable software. I work across the stack — from accessible React interfaces and REST APIs to relational databases, authentication and containerized deployment.
+I'm a **Full Stack Engineer at GoBacolod**, an **IT Support / Technician at True Universal Church of God, Inc.**, and an **Information Technology Intern at SYNK**. I work across the stack — from React interfaces and REST APIs to relational databases, authentication and containerized deployment — while also supporting devices, systems and users.
 
-I've built **nine full-stack projects** across construction ERP, fleet management, school records, courier logistics, restaurant POS, finance, healthcare and smart commuting. I'm a consistent **Dean's Lister** at Carlos Hilado Memorial State University and I'm currently open to full-stack developer opportunities.
+I've built **nine full-stack projects** across construction ERP, fleet management, school records, courier logistics, restaurant POS, finance, healthcare and smart commuting. I'm a consistent **Dean's Lister** at Carlos Hilado Memorial State University and I'm open to opportunities across **full-stack development, IT support and networking**.
 
-- 🔭 Building **ICMIS**, **SwiftRide ERP** and **EnrollPro**
-- 🧩 Interested in **full-stack development**, **microservices** and **networking**
-- 🚀 Experienced with **Laravel, React, Node.js, PostgreSQL, Docker and cloud deployments**
+- 🔭 Full Stack Engineer at **GoBacolod** · IT Support / Technician at **True Universal Church of God, Inc.** · IT Intern at **SYNK**
+- 🛠️ Building **ICMIS**, **SwiftRide ERP** and **EnrollPro**
+- 🌐 Interested in **full-stack development**, **IT support**, **networking** and **infrastructure**
 - 📍 Based in **Bacolod City, Philippines**
+
+## What I do
+
+- **Full-stack development** — designing and shipping web and mobile applications with React, Next.js, Laravel, Node.js, PostgreSQL, Docker and cloud platforms.
+- **IT support and troubleshooting** — providing technical support for devices, systems and users, with a focus on practical fixes and reliable day-to-day operations.
+- **Networking and infrastructure** — interested in how applications, services and infrastructure connect, with networking fundamentals and hands-on troubleshooting experience.
 
 ## Featured projects
 
@@ -81,9 +89,21 @@ More projects, including **Pageturn ERP**, **Beehive**, **WAIS** and a **Healthc
 ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square)
 ![RBAC](https://img.shields.io/badge/RBAC-0F766E?style=flat-square)
+
+**IT support, networking and infrastructure**
+
+![Technical Support](https://img.shields.io/badge/Technical_Support-0F766E?style=flat-square)
+![Troubleshooting](https://img.shields.io/badge/Troubleshooting-B45309?style=flat-square)
+![Device Support](https://img.shields.io/badge/Device_Support-334155?style=flat-square)
+![Operating Systems](https://img.shields.io/badge/Operating_Systems-2563EB?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Networking](https://img.shields.io/badge/Networking-1F4E8C?style=flat-square)
+![Network Fundamentals](https://img.shields.io/badge/Network_Fundamentals-0369A1?style=flat-square)
+![Connectivity](https://img.shields.io/badge/Connectivity-0E7490?style=flat-square)
+![Infrastructure](https://img.shields.io/badge/Infrastructure-475569?style=flat-square)
+![IT Operations](https://img.shields.io/badge/IT_Operations-7C3AED?style=flat-square)
 
 ## GitHub snapshot
 
@@ -104,4 +124,4 @@ More projects, including **Pageturn ERP**, **Beehive**, **WAIS** and a **Healthc
 - 💼 **LinkedIn:** [linkedin.com/in/jegrick-sildora](https://www.linkedin.com/in/jegrick-sildora/)
 - 📫 **Email:** [jegs.sildora@gmail.com](mailto:jegs.sildora@gmail.com)
 
-<p align="center"><em>Currently open to full-stack developer opportunities.</em></p>
+<p align="center"><em>Currently open to full-stack, IT support and networking opportunities.</em></p>
