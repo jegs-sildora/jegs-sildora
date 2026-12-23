@@ -1,10 +1,14 @@
 <div align="center">
 
-# Hi, I'm Jegrick A. Sildora 👋
+<a href="https://jegrick-sildora.netlify.app/">
+  <img src="https://jegrick-sildora.netlify.app/assets/og-image.png" alt="Jegrick A. Sildora — Full Stack Engineer, IT Support and Networking in Bacolod City, Philippines" width="100%" />
+</a>
+
+# Jegrick A. Sildora
 
 **Full Stack Engineer · IT Support & Networking**
 
-I build practical web and mobile systems — and keep devices, systems and networks running.
+Full Stack Engineer at GoBacolod, IT Support / Technician at True Universal Church of God, Inc., and IT Intern at SYNK. I build practical web and mobile systems — and keep devices, systems and networks running.
 
 Bacolod City, Philippines
 
@@ -16,9 +20,9 @@ Bacolod City, Philippines
 
 ---
 
-## About me
+## About Jegrick A. Sildora
 
-I'm a **Full Stack Engineer at GoBacolod**, an **IT Support / Technician at True Universal Church of God, Inc.**, and an **Information Technology Intern at SYNK**. I work across the stack — from React interfaces and REST APIs to relational databases, authentication and containerized deployment — while also supporting devices, systems and users.
+I'm **Jegrick A. Sildora**, a **Full Stack Engineer at GoBacolod**, an **IT Support / Technician at True Universal Church of God, Inc.**, and an **Information Technology Intern at SYNK**. I work across the stack — from React interfaces and REST APIs to relational databases, authentication and containerized deployment — while also supporting devices, systems and users.
 
 I've built **nine full-stack projects** across construction ERP, fleet management, school records, courier logistics, restaurant POS, finance, healthcare and smart commuting. I'm a consistent **Dean's Lister** at Carlos Hilado Memorial State University and I'm open to opportunities across **full-stack development, IT support and networking**.
 
