@@ -1,14 +1,14 @@
 <div align="center">
 
 <a href="https://jegrick-sildora.netlify.app/">
-  <img src="https://jegrick-sildora.netlify.app/assets/og-image.png" alt="Jegrick A. Sildora — Full Stack Engineer, IT Support and Networking in Bacolod City, Philippines" width="100%" />
+  <img src="https://jegrick-sildora.netlify.app/assets/og-image.png" alt="Jegrick A. Sildora — Full Stack AI Engineer, IT Support and Networking in Bacolod City, Philippines" width="100%" />
 </a>
 
 # Jegrick A. Sildora
 
-**Full Stack Engineer · IT Support & Networking**
+**Full Stack AI Engineer · IT Support & Networking**
 
-Full Stack Engineer at GoBacolod, IT Support / Technician at True Universal Church of God, Inc., and IT Intern at SYNK. I build practical web and mobile systems — and keep devices, systems and networks running.
+Full Stack AI Engineer at GoBacolod, IT Support / Technician at True Universal Church of God, Inc., and IT Intern at SYNK, with customer-facing sales and support experience from 4J Sari-Sari Store (2017–2025). I build practical web, mobile and AI-assisted systems — and keep devices, systems and networks running.
 
 Bacolod City, Philippines
 
@@ -22,19 +22,23 @@ Bacolod City, Philippines
 
 ## About Jegrick A. Sildora
 
-I'm **Jegrick A. Sildora**, a **Full Stack Engineer at GoBacolod**, an **IT Support / Technician at True Universal Church of God, Inc.**, and an **Information Technology Intern at SYNK**. I work across the stack — from React interfaces and REST APIs to relational databases, authentication and containerized deployment — while also supporting devices, systems and users.
+I'm **Jegrick A. Sildora**, a **Full Stack AI Engineer at GoBacolod**, an **IT Support / Technician at True Universal Church of God, Inc.**, and an **Information Technology Intern at SYNK**. I work across the stack — from React interfaces and REST APIs to relational databases, authentication and containerized deployment — with AI-assisted features, while also supporting devices, systems and users.
 
-I've built **nine full-stack projects** across construction ERP, fleet management, school records, courier logistics, restaurant POS, finance, healthcare and smart commuting. I'm a consistent **Dean's Lister** at Carlos Hilado Memorial State University and I'm open to opportunities across **full-stack development, IT support and networking**.
+I've built **nine full-stack projects** across construction ERP, fleet management, school records, courier logistics, restaurant POS, finance, healthcare and smart commuting. I'm a consistent **Dean's Lister** at Carlos Hilado Memorial State University and I'm open to opportunities across **full-stack AI development, IT support and networking**.
 
-- 🔭 Full Stack Engineer at **GoBacolod** · IT Support / Technician at **True Universal Church of God, Inc.** · IT Intern at **SYNK**
+Before and alongside my technical roles, I worked as a **Sales Associate at 4J Sari-Sari Store (2017–2025)**, providing customer-facing sales and support. That experience strengthened the communication, user assistance and problem-solving skills I apply in IT support.
+
+- 🔭 Full Stack AI Engineer at **GoBacolod** · IT Support / Technician at **True Universal Church of God, Inc.** · IT Intern at **SYNK**
+- 🏪 Sales Associate at **4J Sari-Sari Store** (2017–2025) · customer-facing sales and support experience
 - 🛠️ Building **ICMIS**, **SwiftRide ERP** and **EnrollPro**
 - 🌐 Interested in **full-stack development**, **IT support**, **networking** and **infrastructure**
 - 📍 Based in **Bacolod City, Philippines**
 
 ## What I do
 
-- **Full-stack development** — designing and shipping web and mobile applications with React, Next.js, Laravel, Node.js, PostgreSQL, Docker and cloud platforms.
+- **Full-stack and AI-assisted development** — designing and shipping web and mobile applications with AI-assisted features using React, Next.js, Laravel, Node.js, PostgreSQL, Docker and cloud platforms.
 - **IT support and troubleshooting** — providing technical support for devices, systems and users, with a focus on practical fixes and reliable day-to-day operations.
+- **Customer-facing support** — sales and customer assistance experience from 4J Sari-Sari Store (2017–2025), supporting communication and problem-solving in IT support work.
 - **Networking and infrastructure** — interested in how applications, services and infrastructure connect, with networking fundamentals and hands-on troubleshooting experience.
 
 ## Featured projects
@@ -96,6 +100,11 @@ More projects, including **Pageturn ERP**, **Beehive**, **WAIS** and a **Healthc
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square)
 ![RBAC](https://img.shields.io/badge/RBAC-0F766E?style=flat-square)
 
+**AI-assisted development**
+
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6D28D9?style=flat-square)
+![AI-Assisted Development](https://img.shields.io/badge/AI--Assisted_Development-0E7490?style=flat-square)
+
 **IT support, networking and infrastructure**
 
 ![Technical Support](https://img.shields.io/badge/Technical_Support-0F766E?style=flat-square)
@@ -128,4 +137,4 @@ More projects, including **Pageturn ERP**, **Beehive**, **WAIS** and a **Healthc
 - 💼 **LinkedIn:** [linkedin.com/in/jegrick-sildora](https://www.linkedin.com/in/jegrick-sildora/)
 - 📫 **Email:** [jegs.sildora@gmail.com](mailto:jegs.sildora@gmail.com)
 
-<p align="center"><em>Currently open to full-stack, IT support and networking opportunities.</em></p>
+<p align="center"><em>Currently open to full-stack AI, IT support and networking opportunities.</em></p>
